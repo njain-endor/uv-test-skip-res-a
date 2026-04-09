@@ -1,0 +1,8 @@
+[project]
+name = "pkg-alpha"
+version = "0.1.0"
+description = "Alpha package with flask dependency"
+requires-python = ">=3.10"
+dependencies = [
+    "flask>=3.0.0",
+]

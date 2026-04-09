@@ -1,0 +1,8 @@
+[project]
+name = "pkg-beta"
+version = "0.1.0"
+description = "Beta package with pydantic dependency"
+requires-python = ">=3.10"
+dependencies = [
+    "pydantic>=2.0.0",
+]

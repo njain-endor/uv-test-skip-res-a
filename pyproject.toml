@@ -1,0 +1,16 @@
+[project]
+name = "uv-test-skip-res-a"
+version = "0.1.0"
+description = "Test project A for PR skip resolution validation"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "requests>=2.31.0",
+    "click>=8.1.0",
+]
+
+[tool.uv]
+dev-dependencies = []
+
+[tool.uv.workspace]
+members = ["packages/*"]
